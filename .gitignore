@@ -1,0 +1,5 @@
+build/
+.vscode/
+.clang-format
+backup/
+hostnames.txt
