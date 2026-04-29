@@ -6,7 +6,6 @@ namespace Tornado
     {
         merkle::Tree::Hash hash = {};
         // Implement from here
-        std::cout << "lol" << std::endl;
         // To here
         return hash;
     }

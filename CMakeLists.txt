@@ -66,4 +66,4 @@ target_include_directories(tornado PUBLIC inc/)
 include(src/CMakeLists.txt)
 
 #grpc++ caueses segmentation faults, when used with mp-spdz
-target_link_libraries(tornado PUBLIC sodium gmpxx gmp merkle OpenSSL::SSL OpenSSL::Crypto)
+target_link_libraries(tornado PUBLIC  gmpxx gmp merkle OpenSSL::SSL OpenSSL::Crypto)
