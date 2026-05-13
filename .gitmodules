@@ -1,0 +1,3 @@
+[submodule "lib/merklecpp"]
+	path = lib/merklecpp
+	url = https://github.com/microsoft/merklecpp
